@@ -1,0 +1,11 @@
+{
+  "e87a9ce82ff24e96": {
+    "file_id": "e87a9ce82ff24e96",
+    "file_name": "2512.24695v1.pdf",
+    "n_chunks": 89,
+    "n_blocks": 52,
+    "llm_labeled": false,
+    "partition_id": "7e9ab850",
+    "topics": "[\"text\", \"learning\", \"formula\", \"models\", \"llms\", \"context\", \"brain\", \"memory\"]"
+  }
+}
